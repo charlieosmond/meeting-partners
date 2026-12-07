@@ -210,11 +210,35 @@ textarea{min-height:110px}
   <p class="label">Apply</p>
   <h2>Tell us who you are</h2>
   <p>We check every applicant's LinkedIn profile before sharing any list, and reply within 24 hours.</p>
-  <p><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdc0G18U000hoBcsxh6aWXj6Mb2FWgofWFMGSnM_N03RKI82w/viewform">Open the application form</a></p>
+  <p><a class="btn" id="apply-link" href="https://docs.google.com/forms/d/e/1FAIpQLSdc0G18U000hoBcsxh6aWXj6Mb2FWgofWFMGSnM_N03RKI82w/viewform">Open the application form</a></p>
   <p class="note">Takes about five minutes. Have your LinkedIn profile link and a sample of your first message ready.</p>
   <p class="note" style="margin-top:32px">Triptease meeting partners are independent businesses, not employees or agents of Triptease.</p>
  </div>
 </section>
+<script>
+// Visit log: records page views and Apply clicks with the ?r= code from the email link.
+(function(){
+  var LOG='https://docs.google.com/forms/d/e/1FAIpQLSfn6YkY4xkbwXkl63a8QnT90T9P7TqzXglxWd7YlBTaeLUEJg/formResponse';
+  var ref='none';
+  try{
+    ref=new URLSearchParams(location.search).get('r')||sessionStorage.getItem('mp_ref')||'none';
+    if(ref!=='none'){sessionStorage.setItem('mp_ref',ref);}
+  }catch(e){}
+  function log(ev){
+    var b=new URLSearchParams();
+    b.append('entry.1458882294',ref);
+    b.append('entry.1455087292',ev);
+    b.append('entry.1374550502',document.referrer||'');
+    try{
+      if(navigator.sendBeacon&&navigator.sendBeacon(LOG,b)){return;}
+    }catch(e){}
+    try{fetch(LOG,{method:'POST',mode:'no-cors',body:b,keepalive:true});}catch(e){}
+  }
+  log('view');
+  var a=document.getElementById('apply-link');
+  if(a){a.addEventListener('click',function(){log('apply_click');});}
+})();
+</script>
 
 </body>
 </html>
