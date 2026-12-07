@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Triptease meeting partners</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=PT+Serif&display=swap">
+<style>
+/* Triptease brand, light page with one ink hero. Single column, 1040px, cards on white. */
+:root{color-scheme:light;--ink:#121217;--panel:#1E1E27;--line-dark:#2C2C38;--white:#fff;--mist:#F5F5F7;--border:#E6E6EB;--violet:#5E43C2;--copper:#ED6E2E;--copper-text:#C4531C;--slate:#6B7078;--body:#4A4E57;--head-dark:#F7F4F1;--body-dark:#C9CAD3;--lav:#EEE8F7;--serif:"PT Serif",Georgia,serif;--sans:"PT Sans",Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--white);color:var(--body);font:17px/1.55 var(--sans)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;color:var(--ink);text-wrap:balance;margin:0}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+section{padding:64px 0;border-bottom:1px solid var(--border)}
+.label{font:700 13px/1.3 var(--sans);letter-spacing:2px;text-transform:uppercase;color:var(--violet);margin:0 0 12px}
+h2{font-size:38px;line-height:1.15;margin-bottom:20px}
+h3{font-size:22px;line-height:1.25;margin-bottom:8px}
+p{margin:0 0 14px;max-width:68ch}
+.grid{display:grid;gap:20px}.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}.g3{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}.g4{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.card{background:var(--white);border:1px solid var(--border);border-radius:20px;padding:24px}
+.card p:last-child,.card ul:last-child{margin-bottom:0}
+ul{margin:0 0 14px;padding-left:20px}li{margin-bottom:6px}
+a{color:var(--violet)}
+.btn{display:inline-block;background:var(--violet);color:#fff;font:700 16px var(--sans);padding:14px 24px;border-radius:999px;text-decoration:none;border:0;cursor:pointer}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--copper);outline-offset:2px}
+.note{font-size:14px;color:var(--slate)}
+.draft{background:var(--lav);color:var(--ink);font-size:14px;padding:10px 24px;text-align:center}
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:16px}
+th{background:var(--ink);color:var(--head-dark);text-align:left;font-weight:700;padding:12px 14px}
+td{padding:12px 14px;border-bottom:1px solid var(--border);vertical-align:top}
+tr:nth-child(even) td{background:var(--mist)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header style="background:#fff;border-bottom:1px solid var(--border)"><div class="wrap" style="padding-top:16px;padding-bottom:16px"><img src="assets/triptease-logo.png" alt="Triptease" width="150" height="25" style="display:block"></div></header>
+
+<style>
+.hero{background:radial-gradient(900px 500px at 0 0,#3B2A22,transparent 70%),radial-gradient(900px 500px at 100% 100%,#2A2350,transparent 70%),var(--ink);color:var(--body-dark);padding:72px 0;border:0}
+.hero .label{color:var(--copper)}
+.hero h1{color:var(--head-dark);font-size:clamp(38px,6vw,64px);line-height:1.06;margin-bottom:20px}
+.hero h1 span{color:var(--copper);display:block}
+.hero p{font-size:20px;max-width:56ch}
+.facts{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}
+.facts div{background:var(--panel);border:1px solid var(--line-dark);border-radius:16px;padding:14px 18px;color:var(--head-dark)}
+.facts b{font:400 30px var(--serif);color:var(--copper);display:block}
+</style>
+<section class="hero">
+ <div class="wrap">
+  <h1>Book meetings with hotel marketers.<span>Get paid for every meeting.</span></h1>
+  <p>You offered to book us meetings. We said yes. This page has everything you need to start: what we sell, who to target, the rules and the application form. We look forward to seeing your work!</p>
+  <div class="facts">
+   <div><b>$150</b>per qualified meeting held</div>
+   <div><b>500</b>hotels in your first list</div>
+   <div><b>+$250 +$1,000</b>deal progression bonus</div>
+  </div>
+  <a class="btn" href="#apply">Apply to be a partner</a>
+ </div>
+</section>
+
+<style>
+.steps{counter-reset:s}
+.steps .card{position:relative;padding-top:60px}
+.steps .card::before{counter-increment:s;content:counter(s);position:absolute;top:14px;left:24px;font:400 34px var(--serif);color:var(--copper)}
+</style>
+<section>
+ <div class="wrap">
+  <p class="label">How it works</p>
+  <h2>Four steps from application to payment</h2>
+  <div class="grid g4 steps">
+   <div class="card"><h3>Apply</h3><p>Fill in the short application form. We reply within 24 hours.</p></div>
+   <div class="card"><h3>Get your list</h3><p>Send us your hotel list to check, or ask for 500 hotels from us in one country.</p></div>
+   <div class="card"><h3>Run your outreach</h3><p>Your channels, your creativity. Send hotels to your tracked booking link.</p></div>
+   <div class="card"><h3>Get paid</h3><p>Within 24 hours of a meeting happening we will confirm it, and we pay monthly against your invoices.</p></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <p class="label">What you are selling</p>
+  <h2>The Agentic Marketing Platform for hotels</h2>
+  <p>Triptease helps hotels win more direct bookings and rely less on online travel agents such as Booking.com and Expedia. Hotel teams ask the Triptease Agent about their marketing performance, have it investigate rate problems, and get campaigns drafted for their approval.</p>
+  <div class="grid g3" style="margin-top:24px">
+   <div class="card"><h3>The Triptease Agent</h3><p>Answers performance questions, investigates rate discrepancies and drafts campaigns for review, using the hotel's own data.</p></div>
+   <div class="card"><h3>Metasearch</h3><p>Automated bidding on Google Hotel Ads and other metasearch sites, where guests compare prices.</p></div>
+   <div class="card"><h3>Price Match</h3><p>Matches OTA prices automatically on metasearch and on the hotel's website.</p></div>
+   <div class="card"><h3>Messages</h3><p>Personalized offers and messages on the hotel website for each type of guest.</p></div>
+   <div class="card"><h3>Paid Search and Retargeting</h3><p>Search and display ads that bring guests back to book direct.</p></div>
+   <div class="card"><h3>Email</h3><p>Abandoned-booking emails that stop automatically when the guest books.</p></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.stat b{font:400 44px/1.1 var(--serif);color:var(--copper);display:block;margin-bottom:6px}
+.stat.hero-tile{background:var(--ink);border-color:var(--ink);color:var(--body-dark)}
+</style>
+<section>
+ <div class="wrap">
+  <p class="label">Why hotels take the meeting</p>
+  <h2>Built only for hotels, on data others do not have</h2>
+  <div class="grid g2">
+   <div>
+    <ul>
+     <li><b>The number one AI-native marketing platform for hotels.</b> Built only for hotels, around the Triptease Agent.</li>
+     <li><b>Deeply integrated with hoteliers' core workflows and systems.</b> Booking engines, CRMs and revenue systems.</li>
+     <li><b>Over 100 skills and sub-agents.</b> Specialists the Agent calls on to analyze performance, plan and draft campaigns.</li>
+     <li><b>Multi-channel attribution.</b> Across the core marketing channels hoteliers use today: Metasearch, Paid Search, Retargeting, Email and on-site Messages.</li>
+     <li><b>Hotel-specific data.</b> Live pricing, parity against OTAs and guest intent, in one place.</li>
+     <li><b>Action, not only insight.</b> The Agent drafts the campaign. The hotel approves it.</li>
+    </ul>
+    <p class="note">The hook that works for us: "See how a hotel marketing team becomes AI-native."</p>
+   </div>
+   <div class="grid g2" style="grid-template-columns:1fr 1fr">
+    <div class="card stat hero-tile"><b>80M+</b>metasearch bid adjustments a day</div>
+    <div class="card stat"><b>44x</b>average return on ad spend from retargeting</div>
+    <div class="card stat"><b>180+</b>integrations with booking engines, CRMs and RMSs</div>
+    <div class="card stat"><b>$1M+</b>booking value at Grand Traverse Resort and Spa</div>
+   </div>
+  </div>
+  <p class="note" style="margin-top:16px">Source for all four figures: triptease.com, read 3 December 2026. Use only numbers we provide you, or you find on our website, in your outreach.</p>
+ </div>
+</section>
+
+<style>
+.vid{width:100%;aspect-ratio:1/1;border-radius:16px;background:var(--ink);display:block;margin-bottom:12px}
+.video{aspect-ratio:16/9;background:var(--mist);border:1px dashed var(--slate);border-radius:16px;display:grid;place-items:center;text-align:center;padding:16px;color:var(--slate);font-size:15px;margin-bottom:12px}
+</style>
+<section>
+ <div class="wrap">
+  <p class="label">Videos you can use</p>
+  <h2>Ads we already run</h2>
+  <p>Link to these in your outreach or use them on your own landing page. Or use them for inspiration, or do something completely different.</p>
+  <div class="grid g3">
+   <div><video class="vid" controls preload="none" playsinline poster="videos/guest-groups.jpg" src="videos/guest-groups.mp4"></video><p style="color:var(--ink);font-weight:700;margin-bottom:4px">"Which guest groups should I build a campaign for?"</p><p class="note">The Agent picks the guest groups worth targeting, then drafts the ad and the website message.</p></div>
+   <div><video class="vid" controls preload="none" playsinline poster="videos/price-match.jpg" src="videos/price-match.mp4"></video><p style="color:var(--ink);font-weight:700;margin-bottom:4px">"Where is my direct rate being undercut right now?"</p><p class="note">The Agent finds the dates, ranks them and publishes a Price Match message.</p></div>
+   <div><video class="vid" controls preload="none" playsinline poster="videos/spanish.jpg" src="videos/spanish.mp4"></video><p style="color:var(--ink);font-weight:700;margin-bottom:4px">"Dame el informe del mes pasado"</p><p class="note">The same in Spanish: last month's report across every hotel, then a website message for guests from Spain.</p></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <p class="label">Who to target</p>
+  <h2>Independent hotels and small groups</h2>
+  <div class="grid g3">
+   <div class="card"><h3>Hotel size</h3><ul><li>More than 100 rooms with an average rate above $100, or</li><li>More than 30 rooms with an average rate above $300</li></ul></div>
+   <div class="card"><h3>Who attends</h3><ul><li>Marketing or ecommerce lead</li><li>Revenue manager or director</li><li>General manager or owner</li></ul></div>
+   <div class="card"><h3>Where</h3><ul><li>Any country we approve for you</li><li>Your own language and market is a plus</li><li>We have salespeople based across the globe, providing 24/7 coverage for meetings</li></ul></div>
+  </div>
+  <p class="note" style="margin-top:16px">Not eligible: current Triptease customers, hotels already talking to our sales team, and hotels held by another partner. We check your list for these before you start.</p>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <p class="label">The offer</p>
+  <h2>Start small. Earn more as you prove it.</h2>
+  <div class="tablewrap"><table>
+   <tr><th>Level</th><th>How you get there</th><th>Hotels</th><th>What we pay</th></tr>
+   <tr><td><b>Trial</b></td><td>Approved application</td><td>500 in one country</td><td>$150 per qualified meeting, for your first 10</td></tr>
+   <tr><td><b>Proven</b></td><td>5 qualified meetings, 60% of held meetings qualified, no complaints</td><td>2,500, plus a second country or language</td><td>$150 per qualified meeting, plus $250 when it becomes a sales opportunity</td></tr>
+   <tr><td><b>Scale</b></td><td>3 opportunities created</td><td>5,000 or more, first pick of new countries</td><td>Proven terms, plus $1,000 when the hotel becomes a customer</td></tr>
+  </table></div>
+  <div class="grid g2" style="margin-top:24px">
+   <div class="card"><h3>A qualified meeting</h3><ul><li>The hotel is on your approved list and meets the size rules</li><li>The attendee works at the hotel or group in one of the roles above</li><li>They booked through your link and joined for at least 20 minutes</li><li>They came to hear about the Triptease Agentic Marketing Platform</li></ul></div>
+   <div class="card"><h3>What we do not pay for</h3><ul><li>Retainers, setup fees, tools or expenses</li><li>Bookings where nobody shows up</li><li>Meetings with suppliers, students, agencies or job seekers</li><li>Hotels that were not on your approved list</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <p class="label">The rules</p>
+  <h2>Seven rules, no exceptions</h2>
+  <div class="grid g2">
+   <ul>
+    <li>Send from your own domains and accounts. Never from anything that looks like Triptease.</li>
+    
+    <li>Use only the claims and numbers we provide you, or you find on our website.</li>
+    <li>Follow the email and calling laws of every country you contact. Honor opt-outs within 48 hours.</li>
+   </ul>
+   <ul>
+    <li>Contact only the hotels on your approved list. Each hotel is yours alone for 60 days.</li>
+    <li>No gift cards or payments to get people to attend.</li>
+    <li>Tell us each month what worked. We share the best ideas with all partners, without naming you.</li>
+    <li>We can pause or end the arrangement at any time, and we pay for every qualified meeting held up to then.</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<style>
+form{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+label{display:block;font-weight:700;color:var(--ink);margin-bottom:6px;font-size:15px}
+input[type=text],input[type=email],input[type=url],select,textarea{width:100%;font:16px var(--sans);padding:12px;border:1px solid #B9BBC4;border-radius:12px;background:#fff;color:var(--ink)}
+textarea{min-height:110px}
+.full{grid-column:1/-1}
+.choice{display:flex;gap:10px;align-items:flex-start;font-weight:400;color:var(--body)}
+.choice input{margin-top:5px}
+#result{display:none;margin-top:24px;background:var(--mist)}
+#result pre{white-space:pre-wrap;font:14px/1.5 ui-monospace,Menlo,monospace;margin:12px 0;color:var(--ink)}
+.err{color:#B3261E;font-size:14px;margin-top:6px}
+</style>
+<section id="apply" style="border:0">
+ <div class="wrap">
+  <p class="label">Apply</p>
+  <h2>Tell us who you are</h2>
+  <p>We check every applicant's LinkedIn profile before sharing any list, and reply within 24 hours.</p>
+  <p><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdc0G18U000hoBcsxh6aWXj6Mb2FWgofWFMGSnM_N03RKI82w/viewform">Open the application form</a></p>
+  <p class="note">Takes about five minutes. Have your LinkedIn profile link and a sample of your first message ready.</p>
+  <p class="note" style="margin-top:32px">Triptease meeting partners are independent businesses, not employees or agents of Triptease.</p>
+ </div>
+</section>
+
+</body>
+</html>
